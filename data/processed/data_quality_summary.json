@@ -1,0 +1,45 @@
+{
+  "source_path": "C:\\Users\\Rakshitha JR\\OneDrive\\Desktop\\moviebuddy\\data\\movie_buddy_starter_3000.xlsx",
+  "detected_format": "utf8_tsv",
+  "sheets_found": [
+    "Titles (single TSV table)"
+  ],
+  "missing_sheets": [
+    "Where to watch",
+    "Data dictionary",
+    "Sources and credits"
+  ],
+  "total_records": 3000,
+  "type_counts": {
+    "Movie": 2477,
+    "Series": 523
+  },
+  "language_counts": {
+    "English": 1100,
+    "Hindi": 450,
+    "Tamil": 250,
+    "Telugu": 250,
+    "Malayalam": 250,
+    "Kannada": 250,
+    "Korean": 200,
+    "Japanese": 120,
+    "Spanish": 80,
+    "French": 50
+  },
+  "certification_counts": {
+    "UA": 542,
+    "U/A 13+": 163,
+    "Unknown": 1226,
+    "A": 309,
+    "U": 497,
+    "U/A 7+": 33,
+    "U/A 16+": 230
+  },
+  "null_counts": {
+    "runtime_min": 285,
+    "rating": 14,
+    "binge_hours": 2749,
+    "poster_url": 4,
+    "imdb_url": 5
+  }
+}

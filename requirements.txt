@@ -1,0 +1,19 @@
+# Core web server (single worker on Render)
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.30.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+
+# Embeddings (ONNX only - no PyTorch, no Sentence Transformers)
+fastembed>=0.4.0,<1.0.0
+
+# Local persistent vector database
+chromadb>=0.5.0,<1.0.0
+
+# Free-tier LLM client
+groq>=0.37.1,<1.0.0
+
+# Environment configuration
+python-dotenv>=1.0.0,<2.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0

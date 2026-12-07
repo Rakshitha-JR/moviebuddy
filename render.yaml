@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: movie-buddy
+    runtime: python
+    plan: free
+    healthCheckPath: /health
+    buildCommand: |
+      set -e
+      python -m pip install -r requirements.txt
+      python -c 'from fastembed import TextEmbedding; from src.vector_store import EMBEDDING_MODEL; TextEmbedding(model_name=EMBEDDING_MODEL)'
+      if test -f data/chroma/chroma.sqlite3; then
+        python -m src.ingestion.build_vector_store --verify-only
+      else
+        python -m src.ingestion.build_vector_store
+      fi
+    startCommand: HF_HUB_OFFLINE=1 python -m uvicorn src.app.main:app --host 0.0.0.0 --port $PORT --workers 1
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: FASTEMBED_CACHE_PATH
+        value: .fastembed-cache
+      - key: HF_HUB_DISABLE_XET
+        value: '1'
+      - key: ANONYMIZED_TELEMETRY
+        value: 'false'

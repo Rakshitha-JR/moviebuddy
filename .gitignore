@@ -1,0 +1,22 @@
+# Environment secrets (never commit .env)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.fastembed-cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
